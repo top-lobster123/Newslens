@@ -1,0 +1,19 @@
+NewsLens - classification report (test set)
+Selected model : Logistic Regression
+Selection      : models tied on macro F1 (1.0000); tie-break rule picks Logistic Regression
+Train rows     : 24,000 | Test rows: 6,000 | Classes: 8
+============================================================
+               precision    recall  f1-score   support
+
+     Business     1.0000    1.0000    1.0000       763
+    Education     1.0000    1.0000    1.0000       751
+Entertainment     1.0000    1.0000    1.0000       752
+       Health     1.0000    1.0000    1.0000       761
+     Politics     1.0000    1.0000    1.0000       751
+      Science     1.0000    1.0000    1.0000       737
+       Sports     1.0000    1.0000    1.0000       738
+   Technology     1.0000    1.0000    1.0000       747
+
+     accuracy                         1.0000      6000
+    macro avg     1.0000    1.0000    1.0000      6000
+ weighted avg     1.0000    1.0000    1.0000      6000

@@ -1,0 +1,20 @@
+{
+  "model": "Logistic Regression",
+  "classes": [
+    "Business",
+    "Education",
+    "Entertainment",
+    "Health",
+    "Politics",
+    "Science",
+    "Sports",
+    "Technology"
+  ],
+  "supports_predict_proba": true,
+  "input": "raw news article text (str)",
+  "text_column_used_for_training": "Full_Text",
+  "tfidf_vocabulary_size": 198,
+  "test_accuracy": 1.0,
+  "test_f1_macro": 1.0,
+  "scikit_learn_version_used_for_training": "1.9.1"
+}
